@@ -59,8 +59,9 @@ ul {
   list-style: none;
 }
 li:before {
-  content: "★";
-  color: var(--theme-color);
+  content: url("157_20261119154014.png");
+  margin-right: 8px;
+  vertical-align: middle;
 }
 
 /* --------------------
