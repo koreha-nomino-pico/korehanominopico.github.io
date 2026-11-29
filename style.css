@@ -31,14 +31,15 @@ h1, h2, h3 {
 }
 
 /* --------------------
-　　　　写真サイズ
+      写真サイズ
 ---------------------*/
-
 img {
-  max-width: 100%;
-  width: 240px; /* 好みの横幅（例：200px〜320pxなど）に変更 */
-  height: auto; /* 縦横比を維持 */
-  border-radius: 12px; /* 角丸にしたい場合 */
+  display: block;
+  width: 100%;
+  max-width: 280px; 
+  height: auto;     
+  margin: 16px auto; 
+  border-radius: 12px;
 }
 
 /* --------------------
