@@ -58,10 +58,24 @@ a {
 ul {
   list-style: none;
 }
+li {
+  position: relative;
+  padding-left: 28px;
+}
+
 li:before {
-  content: url("157_20261119154014.png");
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  background-image: url("157_20261119154014.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
   margin-right: 8px;
-  vertical-align: middle;
 }
 
 /* --------------------
